@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file original="ModulesStoremonitAdmin.xlf" source-language="pl-PL" target-language="pl-PL" datatype="plaintext">
+    <body>
+      <trans-unit id="0ed8c5b61ee45c035de3b3f65805af7b">
+        <source>Adds the storemonit-verification meta tag to the page head.</source>
+        <target>Dodaje znacznik meta storemonit-verification do sekcji head strony.</target>
+      </trans-unit>
+      <trans-unit id="28f0d6abe00c0d9fb1974b18609cff50">
+        <source>Invalid value. Allowed characters: letters, digits, "_" and "-".</source>
+        <target>Nieprawidłowa wartość. Dozwolone znaki: litery, cyfry, „_” oraz „-”.</target>
+      </trans-unit>
+      <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
+        <source>Save</source>
+        <target>Zapisz</target>
+      </trans-unit>
+      <trans-unit id="f38f5974cdc23279ffe6d203641a8bdf">
+        <source>Settings updated.</source>
+        <target>Ustawienia zostały zaktualizowane.</target>
+      </trans-unit>
+      <trans-unit id="5aac6cb53b926504288675e03440a5bb">
+        <source>Store Monit integration</source>
+        <target>Integracja Store Monit</target>
+      </trans-unit>
+      <trans-unit id="4a3aa5827e5a27faeba7f9c1103ae102">
+        <source>Store Monit settings</source>
+        <target>Ustawienia Store Monit</target>
+      </trans-unit>
+      <trans-unit id="23a7fe4ed35bfa85ba2615356e9f1efa">
+        <source>Verification content</source>
+        <target>Znacznik weryfikacyjny</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
